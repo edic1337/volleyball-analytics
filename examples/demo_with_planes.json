@@ -1,0 +1,24 @@
+[
+  {
+    "track_id": 1,
+    "start_s": 0,
+    "end_s": 0.4,
+    "reference_kmh": 52.23174866005179,
+    "anchors": [
+      {
+        "pts": 0,
+        "axis": "x",
+        "value_m": 4.0,
+        "sigma_m": 0.12,
+        "sigma_s": 0.01
+      },
+      {
+        "pts": 0.34155,
+        "axis": "x",
+        "value_m": 9.0,
+        "sigma_m": 0.08,
+        "sigma_s": 0.01
+      }
+    ]
+  }
+]

@@ -1,0 +1,20 @@
+[
+  {
+    "track_id": 1,
+    "start_s": 0,
+    "end_s": 0.4,
+    "reference_kmh": 52.23174866005179
+  },
+  {
+    "track_id": 2,
+    "start_s": 0,
+    "end_s": 0.4,
+    "reference_kmh": 24.578802349940666
+  },
+  {
+    "track_id": 3,
+    "start_s": 0,
+    "end_s": 0.7666666666666667,
+    "reference_kmh": 32.87083154010409
+  }
+]

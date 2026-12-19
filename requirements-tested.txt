@@ -1,0 +1,9 @@
+# Tested CPU application versions. Install the torch/torchvision CPU pair from
+# the PyTorch CPU index first (see README).
+numpy==2.3.5
+scipy==1.17.0
+opencv-python==5.1.0.95
+ultralytics==8.4.114
+lap==0.5.14
+torch==2.8.0
+torchvision==0.23.0

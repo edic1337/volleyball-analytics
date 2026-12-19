@@ -60,9 +60,9 @@ def cut_video_opencv(input_path, output_path, start_sec, end_sec):
 
 
 if __name__ == "__main__":
-    INPUT_VIDEO = "26-02-28-practice.mp4"      
-    OUTPUT_VIDEO = "trimmed_clip_short_2.mp4"  
+    INPUT_VIDEO = "8767959337721.mp4"      
+    OUTPUT_VIDEO = "video.mp4"  
     
-    START_STR = "01:16:00"
-    END_STR = "01:16:40"
+    START_STR = "00:33:00"
+    END_STR = "00:33:10"
     cut_video_ffmpeg(INPUT_VIDEO, OUTPUT_VIDEO, START_STR, END_STR)
